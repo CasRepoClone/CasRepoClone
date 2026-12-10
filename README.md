@@ -1,4 +1,4 @@
-
+You will be unlikely to find anything new here - archive of projects and open source work
 ## 🌐 Socials:
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=)](https://leetcode.com/u/CCAMNORtH/)
 
